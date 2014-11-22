@@ -5,9 +5,6 @@ Assuming that you have already setup openshift on your development environment
 #### Add Python app 
 `rhc app create django python-2.7`
 
-#### change directory
-`cd django`
-
 #### add mysql catridge
 `rhc cartridge add mysql-5.5 --app django`
 
@@ -15,7 +12,31 @@ Assuming that you have already setup openshift on your development environment
 `rhc cartridge add phpmyadmin-4 --app django`
 
 #### setup django secret key
-rhc set-env SECRET_KEY="your key here" -a django
+`rhc set-env SECRET_KEY="your key here" -a django`
+
+
+#### change app directory
+`cd django`
+and download your code to this directory
+
+`
+import os
+from setuptools import setup, find_packages
+ 
+PROJECT_ROOT = os.path.dirname(os.path.abspath(__file__))
+ 
+setup(name='cyclesafe',
+    version='1.0',
+    author='chakri',
+    author_email='9chakri@gmail.com',
+    url='https://yoururl',
+    packages=find_packages(),
+    include_package_data=True,
+    description='description',
+    install_requires=open('%s/requirements.txt' % os.environ.get('OPENSHIFT_REPO_DIR', PROJECT_ROOT)).readlines(),
+)
+`
+
 
 
 
