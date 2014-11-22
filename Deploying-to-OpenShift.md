@@ -19,7 +19,10 @@ Assuming that you have already setup openshift on your development environment
 `cd django`
 and download your code to this directory
 
-`
+#### download your code to this folder and  add/edit setup.py file
+This file is executed when ever you push code to openshift
+
+```python
 import os
 from setuptools import setup, find_packages
  
@@ -35,9 +38,7 @@ setup(name='cyclesafe',
     description='description',
     install_requires=open('%s/requirements.txt' % os.environ.get('OPENSHIFT_REPO_DIR', PROJECT_ROOT)).readlines(),
 )
-`
-
-
+```
 
 
 Note:
