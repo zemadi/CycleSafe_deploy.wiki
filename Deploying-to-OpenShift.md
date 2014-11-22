@@ -51,7 +51,7 @@ setup(name='cyclesafe',
 `rhc apps`   
 This will show openshift ssh URL
 ###### Login
-`ssh e531c13c8c2341ebafc7f4f182fa1b48@cyclesafe.rhcloud.com`
+`ssh yousshida@cyclesafe.rhcloud.com`
 ###### echo varaible values
 `echo $OPENSHIFT_MYSQL_DB_PORT`
 `echo $OPENSHIFT_MYSQL_DB_HOST`
