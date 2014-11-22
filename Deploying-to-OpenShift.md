@@ -59,6 +59,9 @@ This will show openshift ssh URL
 `echo  ${OPENSHIFT_PYTHON_IP}`
 `echo  ${OPENSHIFT_PYTHON_HOST}`
 
+###### To load static files
+`python manage.py collectstatic` 
+
 ###### goto repo
 ` cd app-root/repo`
 
