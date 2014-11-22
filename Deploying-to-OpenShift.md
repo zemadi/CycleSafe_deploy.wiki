@@ -17,9 +17,11 @@ Assuming that you have already setup openshift on your development environment
 
 #### change app directory
 `cd django`
+
 and download your code to this directory
 
-#### download your code to this folder and  add/edit setup.py file
+#### download your code to this folder 
+##### add/edit setup.py file
 This file is executed when ever you push code to openshift
 
 ```python
@@ -40,6 +42,14 @@ setup(name='cyclesafe',
 )
 ```
 
+##### Change settings.py to match openshift environment
+`env_var = os.environ['OPENSHIFT_ENV_VAR']`
+
+#####  To view openshift env variable use following commands
+`rhc apps`
+echo $OPENSHIFT_MYSQL_DB_PORT
+python  manage.py runserver 127.5.87.129:8080 --settings=cyclesafe.settings
+pythomanage.py syncdb --noinput
 
 Note:
 
