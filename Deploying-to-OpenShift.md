@@ -46,8 +46,19 @@ setup(name='cyclesafe',
 `env_var = os.environ['OPENSHIFT_ENV_VAR']`
 
 #####  To view openshift env variable use following commands
-`rhc apps`
-echo $OPENSHIFT_MYSQL_DB_PORT
+###### Get ssh urlecho  ${OPENSHIFT_APP_NAME}
+
+`rhc apps`   
+This will show openshift ssh URL
+###### Login
+`ssh e531c13c8c2341ebafc7f4f182fa1b48@cyclesafe.rhcloud.com`
+###### echo varaible values
+`echo $OPENSHIFT_MYSQL_DB_PORT
+echo $OPENSHIFT_MYSQL_DB_HOST
+echo  ${OPENSHIFT_DATA_DIR}
+echo  ${OPENSHIFT_PYTHON_IP}
+echo  ${OPENSHIFT_PYTHON_HOST}`
+
 python  manage.py runserver 127.5.87.129:8080 --settings=cyclesafe.settings
 pythomanage.py syncdb --noinput
 
