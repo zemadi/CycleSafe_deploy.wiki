@@ -75,5 +75,7 @@ Note:
 ##### To restart catridge / app
 
 `rhc cartridge restart phpmyadmin-4 -a django`
+
 `rhc cartridge restart mysql-5.5 -a django`
+
 `rhc app restart  -a django`
