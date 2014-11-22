@@ -53,13 +53,21 @@ This will show openshift ssh URL
 ###### Login
 `ssh e531c13c8c2341ebafc7f4f182fa1b48@cyclesafe.rhcloud.com`
 ###### echo varaible values
-`echo $OPENSHIFT_MYSQL_DB_PORT
-echo $OPENSHIFT_MYSQL_DB_HOST
-echo  ${OPENSHIFT_DATA_DIR}
-echo  ${OPENSHIFT_PYTHON_IP}
-echo  ${OPENSHIFT_PYTHON_HOST}`
+`echo $OPENSHIFT_MYSQL_DB_PORT`
+`echo $OPENSHIFT_MYSQL_DB_HOST`
+`echo  ${OPENSHIFT_DATA_DIR}`
+`echo  ${OPENSHIFT_PYTHON_IP}`
+`echo  ${OPENSHIFT_PYTHON_HOST}`
 
-python  manage.py runserver 127.5.87.129:8080 --settings=cyclesafe.settings
+###### goto repo
+` cd app-root/repo`
+
+###### To run app using manage.py  (Make sure you stop app first so that port will be free
+
+`python  manage.py runserver ${OPENSHIFT_PYTHON_IP}:${OPENSHIFT_PYTHON_PORT} --settings=cyclesafe.settings`
+
+
+###### To sync database  (from repo folder)
 pythomanage.py syncdb --noinput
 
 Note:
