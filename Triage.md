@@ -1,6 +1,4 @@
-# Jan 31st 2015
-
-## Process
+# Process
 
 ### How to do the work
 
@@ -22,9 +20,11 @@
  * like this
 4. Let everyone know you updated it by emailing the group.
 
-## Triage
+# Triage
 
 Here is the list of features and operations duties we will be working on.
+
+## Jan 31st 2015
 
 ### Features
 1. trip-planner (**Zhila**)
