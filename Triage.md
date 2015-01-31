@@ -12,22 +12,37 @@
 7. After a feature branch is approved, make sure it is merged and that the branch is deleted from github.
 8. Update this wiki and move finished work into the final section below, removing it from the Triage Category, and include the date which the work was finished.
 
+## Adding to Triage
+
+1. Make sure a similar ticket doesn't already exist.
+2. Pick a name that looks good in-this-format
+3. Add comments to describe the ticket
+ * like this
+4. Let everyone know you updated it by emailing the group.
+
 ## Triage
 
 Here is the list of features and operations duties we will be working on.
 
 ### Features
-1. Trip Planner (**Zhila**)
-2. Mobile
-3. Report Icons
-4. Login with Google/Facebook and User Accounts
-5. Report Expiration
+1. trip-planner (**Zhila**)
+2. mobile
+3. report-icons
+4. user-accounts
+ * Login with Google/Facebook and User Accounts
+5. report-expiration
+ * reports should expire after a given period (10m) and then removed from visualization
+6. api-deletes
+ * Already possible if you are an admin.
+ * For user accounts, requires use accounts to be done already.
+7. Load the google maps page faster
+ * Is it currently an iframe?
+ * Single Page application?
 
 ### Ops
-1. Deletes through API
-2. Production Deployment (**Zach**)
+1. production-deployment (**Zach**)
  * Chef, Linode
-3. Javascript Rework (**Ajay**)
+2. javascript-rework (**Ajay**)
  * Reactjs
 
 ## Finished Work
