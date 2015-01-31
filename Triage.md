@@ -14,11 +14,12 @@
 
 ### Adding to the Triage
 
-1. Make sure a similar ticket doesn't already exist.
-2. Pick a name that looks good in-this-format
-3. Add comments to describe the ticket
+1. Each "Triage" occurs at group meetings. In the interim, you can update the latest triage directly.
+2. Make sure a similar ticket doesn't already exist.
+3. Pick a name that looks good in-this-format
+4. Add comments to describe the ticket
  * like this
-4. Let everyone know you updated it by emailing the group.
+5. Let everyone know you updated it by emailing the group.
 
 # Triage
 
