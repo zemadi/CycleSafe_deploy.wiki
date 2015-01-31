@@ -1,6 +1,8 @@
 # Jan 31st 2015
 
-## Triage Process
+## Process
+
+### How to do the work
 
 1. Pick a triaged item below and place your name next to it in () and bolded.
 2. Do your work in a separate branch titled <Category>-<Item Name>.
@@ -12,7 +14,7 @@
 7. After a feature branch is approved, make sure it is merged and that the branch is deleted from github.
 8. Update this wiki and move finished work into the final section below, removing it from the Triage Category, and include the date which the work was finished.
 
-## Adding to Triage
+### Adding to the Triage
 
 1. Make sure a similar ticket doesn't already exist.
 2. Pick a name that looks good in-this-format
