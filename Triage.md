@@ -2,52 +2,21 @@
 
 ### How to do the work
 
-1. Pick a triaged item below and place your name next to it in () and bolded.
-2. Do your work in a separate branch titled <Category>-<Item Name>.
- * Replace all spaces in item names with hyphens "-"
-3. Push your feature/ops branches to the origin repository.
-4. When you are finished doing work or need a review, send an email to all members and request a code review.
-5. Your reviewer will be in charge of merging changes or asking for more work.
-6. Before you merge, pull from master.
-7. After a feature branch is approved, make sure it is merged and that the branch is deleted from github.
-8. Update this wiki and move finished work into the final section below, removing it from the Triage Category, and include the date which the work was finished.
+1. Go to [Github CycleSafe Issues](https://github.com/zemadi/CycleSafe_deploy/issues).
+2. Pick an item.
+3. Create or pull the branch (the names are in parentheses in the titles)
+ * Branch names are hyphen separated and lower case
+4. When you are finished doing work or need a review, send an email to all members and request a code review, and the reviewer makes the call to merge to master or not.
+ * Your reviewer will be in charge of merging changes or asking for more work.
+ * Before you merge, pull from master.
+ * Delete the remote copy of the feature branch
+7. Update the issues page.
 
 ### Adding to the Triage
 
-1. Each "Triage" occurs at group meetings. In the interim, you can update the latest triage directly.
-2. Make sure a similar ticket doesn't already exist.
-3. Pick a name that looks good in-this-format
-4. Add comments to describe the ticket
- * like this
+1. Triages occur at group meetings where we brainstorm and add things to our list of issues as well as update it.
+2. Always make sure you don't duplicate. If you do, mark as duplicate and close the issue.
+3. Pick a name that looks good in-this-format, but include a verbose description in the header of the issue.
+4. Add comments to describe the ticket as best as possible.
 5. Let everyone know you updated it by emailing the group.
-
-# Triage
-
-Here is the list of features and operations duties we will be working on.
-
-## Jan 31st 2015
-
-### Features
-1. trip-planner (**Zhila**)
-2. mobile
-3. report-icons
-4. user-accounts
- * Login with Google/Facebook and User Accounts
-5. report-expiration
- * reports should expire after a given period (10m) and then removed from visualization
-6. api-deletes
- * Already possible if you are an admin.
- * For user accounts, requires use accounts to be done already.
-
-### Ops
-1. production-deployment (**Zach**)
- * Chef, Linode
-2. javascript-rework (**Ajay**)
- * Reactjs
-3. Load the google maps page faster
- * Is it currently an iframe?
- * Single Page application?
-
-## Finished Work
-
-(NONE)
+6. Try only assigning one ticket per person at a time.
