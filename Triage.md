@@ -37,15 +37,15 @@ Here is the list of features and operations duties we will be working on.
 6. api-deletes
  * Already possible if you are an admin.
  * For user accounts, requires use accounts to be done already.
-7. Load the google maps page faster
- * Is it currently an iframe?
- * Single Page application?
 
 ### Ops
 1. production-deployment (**Zach**)
  * Chef, Linode
 2. javascript-rework (**Ajay**)
  * Reactjs
+3. Load the google maps page faster
+ * Is it currently an iframe?
+ * Single Page application?
 
 ## Finished Work
 
