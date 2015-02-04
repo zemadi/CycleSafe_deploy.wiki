@@ -1,1 +1,1 @@
-Welcome to the CycleSafe_deploy wiki!
+Click the links on the right to go to the appropriate Wiki.
