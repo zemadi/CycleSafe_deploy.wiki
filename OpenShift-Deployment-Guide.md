@@ -1,7 +1,36 @@
-Welcome to the CycleSafe deploy wiki!
+# Welcome to the CycleSafe OpenShift wiki!
 
+### To edit the existing cyclesafe app, follow these instructions:   
+**NOTE: You may not be able to test this version locally because some local files are missing (like local_settings.py). Have a separate working local copy.**  
+
+1. Set up openshift in your development environment. https://developers.openshift.com/en/getting-started-overview.html  
+
+1. Log in to OpenShift and clone the django repo locally.  
+
+1. Make your changes or copy your changed files into the openshift django repo.  
+
+1. Push the changes with the following:  
+ ```git add .```  
+ ```git commit -m "add your message text here"```  
+ ```git push```  
+
+1. After logging into Openshift. Go to applications --> Django and copy the Remote Access command at the bottom right. Paste that into your command line.  
+1. OR Follow the instructions here: https://developers.openshift.com/en/managing-remote-connection.html#connecting-to-your-application
+
+1. After SSH, `cd app-root/repo`  
+
+1. `python manage.py collectstatic`
+
+1. Exit SSH with `exit`  
+
+1. Restart the cartridges and app (NOTE: Restarting the cartridges may not be needed but they're included here)
+`rhc cartridge restart phpmyadmin-4 -a django`  
+`rhc cartridge restart mysql-5.5 -a django`  
+`rhc app restart  -a django`  
+
+
+### To setup a new app, follow these instructions:   
 Assuming that you have already setup openshift on your development environment
-
 #### Add Python app 
 `rhc app create django python-2.7`
 
