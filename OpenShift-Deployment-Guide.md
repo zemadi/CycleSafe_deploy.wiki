@@ -14,8 +14,9 @@
  ```git commit -m "add your message text here"```  
  ```git push```  
 
-1. After logging into Openshift. Go to applications --> Django and copy the Remote Access command at the bottom right. Paste that into your command line.  
-1. OR Follow the instructions here: https://developers.openshift.com/en/managing-remote-connection.html#connecting-to-your-application
+1. a. After logging into Openshift. Go to applications --> Django and copy the Remote Access command at the bottom right. Paste that into your command line.  
+OR   
+b. Follow the instructions here: https://developers.openshift.com/en/managing-remote-connection.html#connecting-to-your-application
 
 1. After SSH, `cd app-root/repo`  
 
